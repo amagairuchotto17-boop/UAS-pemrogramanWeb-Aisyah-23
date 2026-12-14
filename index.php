@@ -1,6 +1,6 @@
 <?php
 session_start();
-require_once 'Kasir.php';
+require_once 'kasir.php';
 
 if (!isset($_SESSION['belanja'])) {
     $_SESSION['belanja'] = [];
